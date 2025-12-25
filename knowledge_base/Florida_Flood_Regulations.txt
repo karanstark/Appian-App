@@ -1,0 +1,14 @@
+REGULATION: FL-FLOOD-2024
+TITLE: Florida Residential Flood Insurance Standards
+PAGE: 12
+SECTION: 4.2 - Mandatory Coverage Requirements
+
+It is mandatory for all residential properties located in Zone A (High Risk) to maintain active flood insurance coverage.
+The minimum coverage amount must be equal to the replacement cost of the dwelling or the maximum limit available under the NFIP, whichever is less.
+
+PAGE: 13
+SECTION: 4.3 - Waiting Period Exceptions
+
+Typically, there is a 30-day waiting period for new flood insurance policies to take effect.
+However, verify the "Loan Transaction Exception": If the policy is purchased in connection with a specific loan transaction (purchase, refinance), there is NO waiting period.
+References to this exception must be documented in the case file with the Loan Number.

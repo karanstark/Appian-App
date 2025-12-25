@@ -1,0 +1,18 @@
+INTERNAL SOP: CLAIMS-009
+TITLE: Handling High Priority Flood Claims
+PAGE: 5
+SECTION: 1.1 - Initial Triage
+
+For all claims marked as "Case Priority: High", the agent must acknowledge the case within 15 minutes of receipt.
+Immediate Actions:
+1. Verify policy status and state-specific waiting periods (See Reg FL-FLOOD-2024 for Florida).
+2. If the claim involves standing water > 6 inches, prioritize "Mitigation Services" dispatch immediately.
+
+PAGE: 6
+SECTION: 1.2 - Customer Communication
+
+Do not use technical jargon.
+Explain the next steps clearly:
+- Adjuster assignment (within 24 hours).
+- Proof of Loss documentation (deadline: 60 days from date of loss).
+Citations of these timelines are required in every email response.
